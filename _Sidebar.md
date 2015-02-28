@@ -1,1 +1,1 @@
-[[Link Text|WikiLink]]
+[[Home|Home]]
